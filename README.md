@@ -1,3 +1,9 @@
+# makefun-news-image-20261204
+
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/chenawa39-ctrl/makefun-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/chenawa39-ctrl/makefun-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
 # World news front page — 4 December 2026
 
 Entry for the make.fun daily news-image competition
@@ -18,6 +24,8 @@ advance.
 (or `$MAKEFUN_OUTPUT_DIR/entry.png` when that variable is set), so two
 runs produce identical bytes.
 
-Competition: https://make.fun/c/news-image-20261204
+Competition: https://make.fun/bounty/news-image-20261204
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/news-image-20261204)
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=fmx6kng6&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
